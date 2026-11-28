@@ -75,7 +75,12 @@ def generate_large_graph(filepath: str, num_nodes: int = 20,
 
 
 if __name__ == "__main__":
-    generate_large_parcels(os.path.join("datasets", "large_parcels.csv"), n=100)
-    generate_large_graph(os.path.join("datasets", "large_graph.csv"), num_nodes=20)
-    print("\nDatasets generated successfully!")
+    # Generate Medium Datasets
+    generate_large_parcels(os.path.join("datasets", "medium_parcels.csv"), n=50, seed=123)
+    generate_large_graph(os.path.join("datasets", "medium_graph.csv"), num_nodes=12, seed=123)
+
+    # Generate Large Datasets
+    generate_large_parcels(os.path.join("datasets", "large_parcels.csv"), n=100, seed=42)
+    generate_large_graph(os.path.join("datasets", "large_graph.csv"), num_nodes=20, seed=42)
+    print("\nAll sample datasets (medium and large) generated successfully!")
 

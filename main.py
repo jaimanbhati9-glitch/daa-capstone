@@ -365,6 +365,14 @@ if __name__ == "__main__":
     if "--benchmark" in args:
         # Run only benchmarks
         run_all_benchmarks()
+    elif "--medium" in args:
+        # Run with medium dataset
+        run_pipeline(
+            parcel_file=os.path.join("datasets", "medium_parcels.csv"),
+            graph_file=os.path.join("datasets", "medium_graph.csv"),
+            capacity=35.0,
+            run_benchmarks=True
+        )
     elif "--large" in args:
         # Run with larger dataset
         run_pipeline(
