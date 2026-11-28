@@ -1,0 +1,15 @@
+source,destination,distance
+Warehouse,Customer_A,10
+Warehouse,Customer_B,15
+Warehouse,Customer_F,20
+Customer_A,Customer_B,8
+Customer_A,Customer_C,12
+Customer_B,Customer_D,10
+Customer_B,Customer_E,14
+Customer_C,Customer_D,7
+Customer_C,Customer_F,11
+Customer_D,Customer_E,6
+Customer_D,Customer_G,9
+Customer_E,Customer_G,5
+Customer_F,Customer_G,13
+
